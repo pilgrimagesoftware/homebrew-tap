@@ -1,6 +1,6 @@
 cask "harbourlight" do
-  version "0.8.2"
-  sha256 "e521de67fcfc7b184b1755c972ae616d2ee72d4c36816cd112ccfc35193d07ee"
+  version "0.9.0"
+  sha256 "d7bd6da3cfa3d8f7cf77dacf03e01031e2610d88e24ba5d20d67be5bef744a65"
 
   url "https://github.com/pilgrimagesoftware/Harbourlight/releases/download/v#{version}/Harbourlight_#{version}_aarch64.dmg"
   name "Harbourlight"
