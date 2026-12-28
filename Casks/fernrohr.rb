@@ -1,6 +1,6 @@
 cask "fernrohr" do
-  version "0.24.0"
-  sha256 "73a81734d159d49fd24b1f8e19175ee4ffbce467a3117852aa609dca6b341bff"
+  version "0.25.0"
+  sha256 "3a6f43360d9b06bf884fed8b14efafdb376696046b5f443ced79f3f403729dfe"
 
   url "https://github.com/pilgrimagesoftware/Fernrohr-App/releases/download/v#{version}/Fernrohr_#{version}_aarch64.dmg"
   name "Fernrohr"
