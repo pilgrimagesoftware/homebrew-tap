@@ -1,6 +1,6 @@
 cask "knot-ai" do
-  version "1.49.1"
-  sha256 "0d748ce3692cad1112e0f46083f7bcd843f600a938b73fb1e1cc3ec3594c15e6"
+  version "1.50.0"
+  sha256 "81e8f1449b5243ad3f7d468ebf8350564897caf39153cf81ed2509d2aadf5ecd"
 
   url "https://github.com/pilgrimagesoftware/Knot-App/releases/download/v#{version}/Knot_#{version}_aarch64.dmg"
   name "Knot"
