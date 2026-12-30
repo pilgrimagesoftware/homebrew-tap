@@ -1,6 +1,6 @@
 cask "libri" do
-  version "1.2.0"
-  sha256 "97bf640ab6072532b1f487d542869ab9699f45bb9514247e340840c3f61b7ae3"
+  version "1.3.0"
+  sha256 "2c2705c6c753926979699bbfd9e1032078263ed8122fb7fbe2a4fd6dbc6efa72"
 
   url "https://github.com/pilgrimagesoftware/dtrpg-app.rs/releases/download/v#{version}/Libri_#{version}_aarch64.dmg"
   name "Libri"
@@ -17,11 +17,9 @@ cask "libri" do
 
   app "Libri.app"
 
-  # 1.2.0 links Homebrew's liblzma, which library validation rejects. Re-signing
-  # ad hoc drops the hardened runtime flag. Remove once a release statically
-  # links xz. Clear quarantine, which Gatekeeper would block.
+  # Release builds carry an ad-hoc signature unless Developer ID credentials
+  # are set, so Gatekeeper blocks a quarantined copy.
   postflight_steps do
-    run "/usr/bin/codesign", args: ["--force", "--deep", "--sign", "-", "Libri.app"], chdir: "{{appdir}}"
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "Libri.app"], chdir: "{{appdir}}"
   end
 end
