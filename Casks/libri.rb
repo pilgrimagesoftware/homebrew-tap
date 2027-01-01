@@ -1,6 +1,6 @@
 cask "libri" do
-  version "1.3.0"
-  sha256 "2c2705c6c753926979699bbfd9e1032078263ed8122fb7fbe2a4fd6dbc6efa72"
+  version "1.4.0"
+  sha256 "69a2a531c232e951cb39ae1c10ca3d22de0472b588e9963c01286e6702d9ae68"
 
   url "https://github.com/pilgrimagesoftware/dtrpg-app.rs/releases/download/v#{version}/Libri_#{version}_aarch64.dmg"
   name "Libri"
